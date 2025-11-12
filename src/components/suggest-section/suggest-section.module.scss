@@ -1,0 +1,40 @@
+@import "@/styles/variables.scss";
+
+.outerBox {
+  background-color: #f7f7f7;
+  margin: 5px;
+  padding: 1px;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+.suggestWord {
+  color: #636c7c;
+  font-family: "PingFang SC", sans-serif;
+  font-size: 14px;
+  line-height: 1.2;
+
+  // --- 盒子样式 (合并自 .outerBox 和 .suggestWord) ---
+  background-color: #f7f7f7; // 使用 .outerBox 的背景
+  padding: 4px 8px; // 使用 .suggestWord 的内边距
+  border-radius: 4px; // 使用 .suggestWord 的圆角
+  white-space: nowrap;
+  // --- 布局 (来自 .outerBox) ---
+  margin: 5px; // 这将给每个卡片之间提供 5px 的间距
+}
+
+.orange {
+  color: #FF5000;
+  font-family: "PingFang SC", sans-serif;
+  font-size: 14px;
+  line-height: 1.2;
+  // --- 盒子样式 (合并自 .outerBox 和 .suggestWord) ---
+  background-color: #fff1eb; // 使用 .outerBox 的背景
+  padding: 4px 8px; // 使用 .suggestWord 的内边距
+  border-radius: 4px; // 使用 .suggestWord 的圆角
+  white-space: nowrap;
+  // --- 布局 (来自 .outerBox) ---
+  margin: 5px; // 这将给每个卡片之间提供 5px 的间距
+}
+
+

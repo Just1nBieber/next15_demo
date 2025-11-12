@@ -1,0 +1,661 @@
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/suggest-section/suggest-section.module.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.suggest-section_outerBox__pBvNl {
+  background-color: #f7f7f7;
+  margin: 5px;
+  padding: 1px;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+.suggest-section_suggestWord__4H33w {
+  color: #636c7c;
+  font-family: "PingFang SC", sans-serif;
+  font-size: 14px;
+  line-height: 1.2;
+  background-color: #f7f7f7;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  margin: 5px;
+}
+
+.suggest-section_orange__dcAFz {
+  color: #FF5000;
+  font-family: "PingFang SC", sans-serif;
+  font-size: 14px;
+  line-height: 1.2;
+  background-color: #fff1eb;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  margin: 5px;
+}
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/favor/favor.module.scss ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.favor_iconStart__5vf3N {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.favor_iconStart__5vf3N path {
+  transition: all 0.2s ease;
+  fill: none;
+  stroke: black;
+  stroke-width: 80px;
+}
+.favor_iconStart__5vf3N:hover {
+  transform: scale(1.1);
+}
+.favor_iconStart__5vf3N:hover path {
+  fill: none;
+  stroke: orangered;
+}
+.favor_iconStart__5vf3N.favor_active__Et7If path {
+  fill: orangered;
+  stroke: none;
+}
+
+.favor_favor___Sqqa .favor_act__jAiBN {
+  color: orangered;
+}
+.favor_favor___Sqqa:hover {
+  color: orangered;
+}
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/app/item-detail/[id]/page.module.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.page_detail-info__8He6U {
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 200px;
+}
+.page_detail-info__8He6U .page_left__y3OFa {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+.page_detail-info__8He6U .page_right__xbC3d {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_top-desc__WUilY {
+  margin: 0;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F {
+  margin: 0;
+  position: relative;
+  height: 430px;
+  width: 430px;
+  border-radius: 8px;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_suggestWords__ne0HI,
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_tag__IQfc9 {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: 0;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_suggestWords__ne0HI > *:first-child,
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_tag__IQfc9 > *:first-child {
+  margin-left: 0;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  zoom: 0.88;
+  max-width: 490px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: contain;
+  background-position: 50%, center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 12px 16px;
+  gap: 100px;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  gap: 10px;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_priceLayout__6a87f {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-end;
+  white-space: nowrap;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_priceLayout__6a87f .page_originalPrice__QFpW3 {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  margin-left: 8px;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_priceLayout__6a87f .page_originalPrice__QFpW3 .page_before__PaQpN {
+  font-family: "PingFang SC";
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_priceLayout__6a87f .page_originalPrice__QFpW3 .page_beforeRmb__pgQ6E {
+  font-family: "Inter V";
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_priceLayout__6a87f .page_discountPrice__o22q6 {
+  line-height: 28px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_priceLayout__6a87f .page_discountPrice__o22q6 .page_after__haKBG {
+  font-family: "PingFang SC";
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_priceLayout__6a87f .page_discountPrice__o22q6 .page_afterRmb__rV0Sb {
+  font-family: "Inter V";
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_priceLayout__6a87f .page_discountPrice__o22q6 .page_biggerText__pVMRb {
+  font-family: "Inter V";
+  font-size: 36px;
+  font-weight: 600;
+  height: 28px;
+  letter-spacing: -0.02em;
+  line-height: 28px;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_sold__Dlfun {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_sold__Dlfun .page_cn__aJgLf {
+  font-family: "PingFang SC";
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_leftWrapper__aoatA .page_sold__Dlfun .page_num__pmEmt {
+  font-family: "Inter V";
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_rightWrapper__Svsiz {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_rightWrapper__Svsiz .page_logoWrapper__K0_pC {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_info-card__VPGUk .page_btnCard__w88oG .page_rightWrapper__Svsiz .page_logoWrapper__K0_pC .page_textImg__88u5r {
+  max-height: 18px;
+  max-width: 140px;
+  object-fit: contain;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_zoom-portal__rqrD8 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  z-index: 2;
+  pointer-events: none;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_middleInfo__4_V6F .page_zoom-portal__rqrD8 div {
+  width: 430px !important;
+  height: 430px !important;
+  border-radius: 8px;
+  border: none;
+  box-shadow: none;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_buyNow__11LUs {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_buyNow__11LUs .page_putInSc__znGfv {
+  background-image: linear-gradient(90deg, rgb(255, 203, 0), rgb(255, 148, 2));
+  margin: 0;
+  border-radius: 8px 0 0 8px;
+  border: 0;
+  outline: 0;
+  cursor: pointer;
+  vertical-align: top;
+  padding: 12px 16px;
+  font-size: 14px;
+  height: 48px;
+  line-height: 24px;
+  color: #fff;
+  font-weight: 600;
+  flex: 1 1;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_buyNow__11LUs .page_disCountBuy__rV4Qr {
+  background-image: linear-gradient(90deg, rgb(255, 119, 0), rgb(255, 73, 0));
+  margin: 0;
+  border-radius: 0 8px 8px 0;
+  border: 0;
+  outline: 0;
+  cursor: pointer;
+  vertical-align: top;
+  padding: 12px 16px;
+  font-size: 14px;
+  height: 48px;
+  line-height: 24px;
+  color: #fff;
+  font-weight: 600;
+  flex: 1 1;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_buyNow__11LUs .page_favor__5lm6U {
+  margin-left: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  border: 0;
+  outline: 0;
+  cursor: pointer;
+  font-size: 14px;
+}
+.page_detail-info__8He6U .page_right__xbC3d .page_buyNow__11LUs .page_favor__5lm6U .page_iconStart__VSTUv {
+  background-image: url();
+}
+
+.page_outer__IaVtr {
+  position: relative;
+  max-width: 410px;
+  max-height: 410px;
+  width: 410px;
+  height: 410px;
+  overflow: visible;
+  padding: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.page_detailCarousel___8g_e {
+  width: 100%;
+  height: 100%;
+}
+
+.page_carouselItem__Tem5f {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.page_img__UR15l {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.page_next__Dz_wd {
+  position: absolute;
+  z-index: 10;
+  top: 200px;
+  width: 45px;
+  height: 45px;
+  background-color: rgb(0, 0, 0);
+  filter: alpha(opacity=10);
+  opacity: 0.1;
+  border-radius: 64px;
+  padding: 0;
+  cursor: pointer;
+  transition: opacity 0.3s ease-in-out;
+}
+.page_next__Dz_wd > span {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  vertical-align: center;
+}
+.page_next__Dz_wd:hover, .page_next__Dz_wd.page_btnActive__66hb1 {
+  opacity: 1;
+}
+.page_next__Dz_wd {
+  right: 5px;
+  top: 40%;
+}
+.page_next__Dz_wd > span {
+  background-color: white;
+  -webkit-mask-image: url("/assets/images/aRight.svg");
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-image: url("/assets/images/aRight.svg");
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+.page_prev__A8oak {
+  position: absolute;
+  z-index: 10;
+  top: 200px;
+  width: 45px;
+  height: 45px;
+  background-color: rgb(0, 0, 0);
+  filter: alpha(opacity=10);
+  opacity: 0.1;
+  border-radius: 64px;
+  padding: 0;
+  cursor: pointer;
+  transition: opacity 0.3s ease-in-out;
+}
+.page_prev__A8oak > span {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  vertical-align: center;
+}
+.page_prev__A8oak:hover, .page_prev__A8oak.page_btnActive__66hb1 {
+  opacity: 1;
+}
+.page_prev__A8oak {
+  left: 5px;
+  top: 40%;
+}
+.page_prev__A8oak > span {
+  background-color: white;
+  -webkit-mask-image: url("/assets/images/aLeft.svg");
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-image: url("/assets/images/aLeft.svg");
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+.page_dots__gc1V_ {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  pointer-events: auto;
+  z-index: 10;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+.page_dots__gc1V_ .page_dot__Hwc5U {
+  display: block;
+  width: 15px;
+  height: 15px;
+  border-radius: 64px;
+  background-color: #f2f2f2;
+  background-size: contain;
+}
+.page_dots__gc1V_ .page_active__bFkm7 {
+  background-color: rgb(246, 186, 117);
+  width: 20px;
+  height: 20px;
+}

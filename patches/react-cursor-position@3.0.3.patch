@@ -1,0 +1,13 @@
+diff --git a/package.json b/package.json
+index 914766e09cec37ea5fbe4c7e948bdce45799251d..2e507ec92cf4076f384b1982adbf359fb33cd596 100644
+--- a/package.json
++++ b/package.json
+@@ -80,7 +80,7 @@
+     "webpack-bundle-analyzer": "^2.9.0"
+   },
+   "peerDependencies": {
+-    "react": "~0.14.9 || ^15.0.0 || ^16.0.0"
++    "react": ">=18.0.0"
+   },
+   "dependencies": {
+     "object-assign": "^4.1.1",

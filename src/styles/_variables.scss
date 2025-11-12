@@ -1,0 +1,192 @@
+$contentWidth: 1100px; // 内容宽
+
+$navBarHeight: 73px; // 导航栏高
+$logoWidth: 290px; // logo
+$logoHeight: 70px;
+$searchPanelHeight: 300px; // search
+$searchPanelWidth: 170px;
+
+$cartHeight: 36px;
+$cartWidht: 36px;
+
+$swiperHeight: 480px; // 轮播图高
+$bannerHeight: 320px; // 轮播图高
+$categoryBarHeight: 80px; // 分类栏高
+$recommendHeight: 300px; // 推荐栏高
+
+$imgHeight: 263px; // 商品图片高
+$imgWidth: 263px; // 商品图片高
+
+$footer: 160px; // 底部的高度
+$footerContent: 118px;
+
+$fontSize14: 14px;
+$fontSize12: 12px;
+
+$textTitleColor: #333333;
+$textSubColor: #999;
+$textRedColor: #d74d45;
+$priceColor: #d33a31;
+
+$bgColor: #fff;
+$bgGrayColor: #f2f2f2;
+
+// 背景精灵图
+@mixin bgSpride() {
+  background-image: url("/assets/images/spride.png");
+  background-repeat: no-repeat;
+}
+
+// 水平居中的flex
+@mixin normalFlex($direction: row, $content: space-between) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: $content;
+}
+
+// 调试用
+@mixin border($color: red) {
+  border: 1px solid $color;
+}
+
+@mixin textEllipsis() {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@mixin textMultiEllipsis($line: 2) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: $line; //多行在这里修改数字即可
+  overflow: hidden;
+  /* autoprefixer: ignore next */
+  -webkit-box-orient: vertical;
+}
+
+
+// --- 粘贴到 variables.scss 或 mixins.scss (最终修正版) ---
+
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+@mixin flex($direction: row) {
+  display: flex;
+  flex-direction: $direction;
+}
+
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+@mixin flex-center($direction: row) {
+  @include flex($direction);
+  justify-content: center;
+  align-items: center;
+}
+
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+@mixin flex-row-start-center {
+  @include flex(row);
+  justify-content: flex-start; // 水平靠左
+  align-items: center;        // 垂直居中
+}
+
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+@mixin flex-row-start-start {
+  @include flex(row);
+  justify-content: flex-start; // 水平靠左
+  align-items: flex-start;   // 垂直靠上
+}
+
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+@mixin flex-row-start-end {
+  @include flex(row);
+  justify-content: flex-start; // 水平靠左
+  align-items: flex-end;     // 垂直靠下
+}
+
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+@mixin flex-row-between-center {
+  @include flex(row);
+  justify-content: space-between; // 水平两端对齐
+  align-items: center;           // 垂直居中
+}
+
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+@mixin flex-row-between-start {
+  @include flex(row);
+  justify-content: space-between; // 水平两端对齐
+  align-items: flex-start;       // 垂直靠上
+}
+
+
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+@mixin flex-col-start-start {
+  @include flex(column);
+  justify-content: flex-start; // 垂直靠上
+  align-items: flex-start;   // 水平靠左
+}
+
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+@mixin flex-col-start-center {
+  @include flex(column);
+  justify-content: flex-start; // 垂直靠上
+  align-items: center;     // 水平居中
+}
+
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+@mixin flex-col-start-end {
+  @include flex(column);
+  justify-content: flex-start; // 垂直靠上
+  align-items: flex-end;     // 水平靠右
+}
+
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+@mixin flex-col-center-start {
+  @include flex(column);
+  justify-content: center; // 垂直居中
+  align-items: flex-start; // 水平靠左
+}

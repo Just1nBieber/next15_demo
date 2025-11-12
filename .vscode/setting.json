@@ -1,0 +1,8 @@
+{
+  "scss.includePaths": [
+    "D:/AAALearnStep/next-react/react-next-demo/src/styles"
+  ],
+    "path-intellisense.mappings": {
+    "/assets": "${workspaceFolder}/public/assets"
+  }
+}

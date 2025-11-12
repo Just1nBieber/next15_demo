@@ -1,0 +1,50 @@
+// .iconStart 是 <svg> 标签的 class
+.iconStart {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  
+  // 放大效果的过渡
+  transition: transform 0.2s ease;
+
+  // 选中 <svg> 内部唯一的 <path> 元素
+  path {
+    // 为 fill 和 stroke 的颜色变化添加过渡
+    transition: all 0.2s ease;
+
+    // --- 1. 默认状态 (非 active) ---
+    // (如 image_65d87e.png 所示的黑色描边)
+    fill: none;
+    stroke: black;
+    stroke-width: 80px; // 这是一个相对值，你可能需要调整它，比如 40px 或 60px
+  }
+
+  // --- 2. 悬浮状态 (hover) ---
+  &:hover {
+    transform: scale(1.1); // 放大
+
+    path {
+      // (如 image_65c675.png 所示的橘红色描边)
+      fill: none; // 保持空心
+      stroke: orangered; // 描边变色
+    }
+  }
+
+  // --- 3. 选中状态 (active) ---
+  &.active {
+    path {
+      // (你想要的橘红色填充)
+      fill: orangered;
+      stroke: none; // 填充时，我们不需要描边了
+    }
+  }
+}
+
+.favor {
+  .act {
+    color: orangered;
+  }
+  &:hover {
+    color: orangered;
+  }
+}

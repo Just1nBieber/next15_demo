@@ -9,17 +9,35 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "antd": "^5.27.5",
+    "axios": "^1.12.2",
+    "classnames": "^2.5.1",
+    "next": "15.5.5",
+    "normalize.css": "^8.0.1",
     "react": "19.1.0",
+    "react-cursor-position": "^3.0.3",
     "react-dom": "19.1.0",
-    "next": "15.5.5"
+    "react-image-magnify": "2.7.4",
+    "react-inner-image-zoom": "^4.0.1",
+    "zustand": "^5.0.8"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/react-inner-image-zoom": "^3.0.3",
     "eslint": "^9",
     "eslint-config-next": "15.5.5",
-    "@eslint/eslintrc": "^3"
+    "postinstall-postinstall": "^2.1.0",
+    "sass-embedded": "^1.93.2",
+    "typescript": "^5"
+  },
+  "pnpm": {
+    "patchedDependencies": {
+      "react-cursor-position@2.5.3": "patches/react-cursor-position@2.5.3.patch",
+      "react-cursor-position@3.0.3": "patches/react-cursor-position@3.0.3.patch",
+      "react-image-magnify": "patches/react-image-magnify.patch"
+    }
   }
 }

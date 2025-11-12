@@ -1,0 +1,762 @@
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/app/page.module.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.page_home__LW_lH {
+  overflow: hidden;
+}
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/swiper/swiper.module.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.swiper_top-swiper__zOIhm {
+  height: 480px;
+  position: relative;
+}
+.swiper_top-swiper__zOIhm .swiper_content__v9Kh_ {
+  position: relative;
+}
+.swiper_top-swiper__zOIhm .swiper_carousel__Qhd9L {
+  margin: 0 -1000px;
+}
+.swiper_top-swiper__zOIhm .swiper_carousel__Qhd9L .swiper_swiper-item__2ecco {
+  height: 480px;
+  position: relative;
+}
+.swiper_top-swiper__zOIhm .swiper_carousel__Qhd9L .swiper_swiper-item__2ecco .swiper_swiper-bg__krJ8I {
+  height: 100%;
+  width: 100%;
+  background-position: center center;
+  background-size: 10px auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+.swiper_top-swiper__zOIhm .swiper_carousel__Qhd9L .swiper_swiper-item__2ecco .swiper_image__Sf5E_ {
+  margin: 0 auto;
+}
+.swiper_top-swiper__zOIhm .swiper_dots__FSsV7 {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+.swiper_top-swiper__zOIhm .swiper_dots__FSsV7 li {
+  display: inline-block;
+}
+.swiper_top-swiper__zOIhm .swiper_dots__FSsV7 .swiper_dot__D_aeb {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 5px;
+  background: url("/assets/images/dot.png") no-repeat;
+  background-size: contain;
+}
+.swiper_top-swiper__zOIhm .swiper_dots__FSsV7 .swiper_active__1JdOF {
+  background: url("/assets/images/dot_hover.png") no-repeat;
+  background-size: contain;
+  width: 7px;
+  height: 7px;
+}
+.swiper_top-swiper__zOIhm .swiper_prev__HzleH {
+  position: absolute;
+  top: 208px;
+  width: 37px;
+  height: 63px;
+  background-color: #000;
+  filter: alpha(opacity=10);
+  opacity: 0.1;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.swiper_top-swiper__zOIhm .swiper_prev__HzleH > span {
+  display: inline-block;
+  width: 37px;
+  height: 63px;
+}
+.swiper_top-swiper__zOIhm .swiper_prev__HzleH {
+  left: 20px;
+  top: 208px;
+}
+.swiper_top-swiper__zOIhm .swiper_prev__HzleH > span {
+  background: url("/assets/images/pointlist.png") no-repeat 0 9999px;
+  background-position: 0px 0px;
+}
+.swiper_top-swiper__zOIhm .swiper_next__Vzt2J {
+  position: absolute;
+  top: 208px;
+  width: 37px;
+  height: 63px;
+  background-color: #000;
+  filter: alpha(opacity=10);
+  opacity: 0.1;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.swiper_top-swiper__zOIhm .swiper_next__Vzt2J > span {
+  display: inline-block;
+  width: 37px;
+  height: 63px;
+}
+.swiper_top-swiper__zOIhm .swiper_next__Vzt2J {
+  right: 20px;
+}
+.swiper_top-swiper__zOIhm .swiper_next__Vzt2J > span {
+  background: url("/assets/images/pointlist.png") no-repeat 0 9999px;
+  background-position: -48px 0px;
+}
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/category/category.module.scss ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.category_tab-category___t9Pk {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+.category_tab-category___t9Pk .category_content__JWods {
+  height: 80px;
+}
+.category_tab-category___t9Pk .category_content__JWods .category_category-item__DIjSZ {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  justify-content: center;
+  align-items: center;
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+  margin-top: 16px;
+  cursor: pointer;
+}
+.category_tab-category___t9Pk .category_content__JWods .category_category-item__DIjSZ .category_right__ddV5p {
+  text-align: center;
+}
+.category_tab-category___t9Pk .category_content__JWods .category_category-item__DIjSZ .category_right__ddV5p .category_title__p22WM {
+  margin-left: 10px;
+  max-width: 190px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333333;
+}
+.category_tab-category___t9Pk .category_content__JWods .category_category-item__DIjSZ .category_right__ddV5p .category_sub-title__f7pIv {
+  display: inline-block;
+  padding: 2px 0 0 4px;
+  font-size: 12px;
+  color: #d33a31;
+}
+.category_tab-category___t9Pk .category_content__JWods .category_category-item__DIjSZ .category_right__ddV5p .category_count__8bfFd {
+  display: inline-block;
+  padding-right: 5px;
+}
+.category_tab-category___t9Pk .category_content__JWods > div > div:last-child .category_category-item__DIjSZ {
+  border-right: 1px solid white;
+}
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/recommend/recommend.module.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.recommend_recommend__FEFgm {
+  margin: 40px 0;
+}
+.recommend_recommend__FEFgm .recommend_content__TLjov .ant-row .ant-col:last-child .recommend-item {
+  text-align: right;
+}
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/section-title/section-title.module.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.section-title_section-title__IadTF {
+  margin: 20px 0px 6px 0px;
+  font-size: 24px;
+  color: #333;
+  font-weight: bold;
+}
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/grid-view/grid-view.module.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.grid-view_grid-view__LAgx4 {
+  margin-right: -16px;
+}
+.grid-view_grid-view__LAgx4 .grid-view_view-item__9q6F8 {
+  margin-right: 16px;
+}
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/grid-view-item/grid-view-item.module.scss ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.grid-view-item_grid-view-item__7TfMx .grid-view-item_item-image__nqHKH {
+  width: 263px;
+  height: 263px;
+  position: relative;
+  cursor: pointer;
+}
+.grid-view-item_grid-view-item__7TfMx .grid-view-item_item-image__nqHKH .grid-view-item_tip__Zjd46 {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  top: 10px;
+  left: 10px;
+  background-color: #d33a31;
+  border-radius: 50%;
+  color: #fff;
+  text-align: center;
+  font-size: 15px;
+  padding-top: 12px;
+}
+.grid-view-item_grid-view-item__7TfMx .grid-view-item_item-image__nqHKH .grid-view-item_tip__Zjd46 > div {
+  line-height: 18px;
+}
+.grid-view-item_grid-view-item__7TfMx .grid-view-item_item-image__nqHKH .grid-view-item_original-cost__4QZwM {
+  font-size: 13px;
+  opacity: 0.7;
+  text-decoration: line-through;
+}
+.grid-view-item_grid-view-item__7TfMx .grid-view-item_item-info__k1Im6 {
+  padding-left: 5px;
+  margin-top: 8px;
+  min-height: 38px;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: normal;
+  color: #333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  /* autoprefixer: ignore next */
+  -webkit-box-orient: vertical;
+}
+.grid-view-item_grid-view-item__7TfMx .grid-view-item_item-info__k1Im6 .grid-view-item_label__32k6k {
+  overflow: hidden;
+  box-sizing: border-box;
+  line-height: 19px;
+  padding: 0 3px;
+  border-radius: 1px;
+  font-size: 13px;
+  color: #d33a31;
+  border: 1px solid #d33a31;
+}
+.grid-view-item_grid-view-item__7TfMx .grid-view-item_item-info__k1Im6 .grid-view-item_name__Eyvjb {
+  font-size: 16px;
+  color: #333;
+  padding-left: 8px;
+}
+.grid-view-item_grid-view-item__7TfMx .grid-view-item_item-info__k1Im6 .grid-view-item_name__Eyvjb:hover {
+  text-decoration: underline;
+}
+.grid-view-item_grid-view-item__7TfMx .grid-view-item_item-price__IN1zh {
+  text-align: center;
+  font-size: 16px;
+  color: #d33a31;
+  padding-top: 8px;
+  padding-bottom: 30px;
+}
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.5_react-dom@19.1.0_react@19.1.0__react@19.1.0_sass@1.93.3/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/digitalPanel/digitalPanel.module.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+/**
+ * ===================================================================
+ * Flexbox Mixin 工具库 (安全用于 CSS Modules)
+ * 命名规范: flex-[direction]-[justify]-[align]
+ * ===================================================================
+ */
+/**
+ * @desc 基础 Flex 容器
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * @desc 完美居中 (水平和垂直)
+ * @note 命名特例，因为 "center" 适用于两个轴
+ * @param {String} $direction - (row | column)
+ */
+/**
+ * ===================================================================
+ * 水平流 (Row) Mixins
+ * (主轴: 水平, 交叉轴: 垂直)
+ * ===================================================================
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠上 (垂直)
+ */
+/**
+ * @desc 水平流 + 靠左 (水平) + 靠下 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 居中 (垂直)
+ */
+/**
+ * @desc 水平流 + 两端对齐 (水平) + 靠上 (垂直)
+ */
+/**
+ * ===================================================================
+ * 垂直流 (Column) Mixins
+ * (主轴: 垂直, 交叉轴: 水平)
+ * ===================================================================
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠左 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 居中 (水平)
+ */
+/**
+ * @desc 垂直流 + 靠上 (垂直) + 靠右 (水平)
+ * @note 新增! 你的 .rightWrapper 需要这个
+ */
+/**
+ * @desc 垂直流 + 居中 (垂直) + 靠左 (水平)
+ */
+.digitalPanel_digital-panel__kTMho {
+  height: 180px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 60px;
+  padding-right: 60px;
+}
+.digitalPanel_digital-panel__kTMho .digitalPanel_panel-left__Gih1N .digitalPanel_info__T1nwt {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  justify-content: flex-start;
+  align-items: center;
+}
+.digitalPanel_digital-panel__kTMho .digitalPanel_panel-left__Gih1N .digitalPanel_name__ZObWP {
+  font-size: 32px;
+  font-weight: bold;
+  color: #000000;
+  margin-left: 10px;
+}
+.digitalPanel_digital-panel__kTMho .digitalPanel_panel-left__Gih1N .digitalPanel_desc__zhpLF {
+  position: relative;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.7);
+}
+.digitalPanel_digital-panel__kTMho .digitalPanel_panel-left__Gih1N .digitalPanel_buy-now__NO13o {
+  display: block;
+  margin-top: 16px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
+  text-decoration: none;
+}
+.digitalPanel_digital-panel__kTMho .digitalPanel_panel-right__hJLm5 {
+  position: relative;
+  width: 210px;
+  height: 120px;
+}
+.digitalPanel_digital-panel__kTMho .digitalPanel_panel-right__hJLm5 .digitalPanel_image1__z1ja4 {
+  position: absolute;
+  top: 15px;
+}
+.digitalPanel_digital-panel__kTMho .digitalPanel_panel-right__hJLm5 .digitalPanel_image2__31iVu {
+  position: absolute;
+  top: 0px;
+  left: 50px;
+  z-index: 1;
+}
+.digitalPanel_digital-panel__kTMho .digitalPanel_panel-right__hJLm5 .digitalPanel_image__isNi5 {
+  position: absolute;
+  top: 0;
+  right: 10px;
+  width: 35px;
+  height: 120px;
+  border: none;
+  background: url("/assets/images/pointlist.png") no-repeat 0 9999px;
+  background-position: 0px -73px;
+}
